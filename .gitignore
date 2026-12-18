@@ -1,0 +1,30 @@
+# Terraform state: holds resource IDs, account details and sometimes secrets.
+*.tfstate
+*.tfstate.*
+
+# Saved plan files
+tfplan
+*.tfplan
+
+# Local provider and module downloads (recreated by `terraform init`)
+.terraform/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files often hold secrets; commit an example file instead
+*.tfvars
+*.tfvars.json
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Keep .terraform.lock.hcl committed: it pins provider versions.
